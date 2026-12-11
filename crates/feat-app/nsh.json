@@ -1,0 +1,9 @@
+{
+  "name": "Feat",
+  "id": "com.imchatkit.feat",
+  "appearance": "system",
+  "theme": "theme.json",
+  "rust": ".",
+  "root": "App"
+}
+

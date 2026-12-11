@@ -1,0 +1,20 @@
+[package]
+name = "feat-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+chrono.workspace = true
+dirs.workspace = true
+fs2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+shellexpand.workspace = true
+thiserror.workspace = true
+wait-timeout.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
